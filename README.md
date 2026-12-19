@@ -1,15 +1,3 @@
-
-
-
-
-Computer Learner
-Plus
-
-
-x0kushal-scroll-profile-autosync
-
-Export
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
